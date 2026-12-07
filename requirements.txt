@@ -5,6 +5,8 @@ matplotlib
 seaborn
 scipy
 statsmodels>=0.14.6
+patsy
+scikit-learn
 
 # Kaggle CSV adapter and pandas table styling
 kagglehub[pandas-datasets]
